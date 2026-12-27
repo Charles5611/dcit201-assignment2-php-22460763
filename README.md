@@ -144,4 +144,4 @@ export() is final so every report follows the same steps: header, rows, footer. 
 The interface (Exportable) states what an exporter can do. The abstract class (ReportExporter) holds the shared data and steps. The trait (Timestampable) is a reusable method that any class could use, whatever its parent.
 
 ## Use of AI
-I use AI for to guide me through the questions for me to write the easily
+I use AI for to guide me through the questions for me to write the code easily.
